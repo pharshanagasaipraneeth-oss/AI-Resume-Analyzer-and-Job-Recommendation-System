@@ -1,0 +1,11 @@
+
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+uploads/
+*.pdf
+*.pkl
+*.h5
+*.keras
