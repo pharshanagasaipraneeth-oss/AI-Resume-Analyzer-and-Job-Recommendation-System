@@ -1,0 +1,8 @@
+
+job_title,company,required_skills,description
+Data Analyst,ABC Technologies,"Python, SQL, Excel, Power BI, Statistics, Pandas","Analyze data and create dashboards"
+Machine Learning Engineer,Tech Solutions,"Python, Machine Learning, Scikit-learn, TensorFlow, Deep Learning","Build predictive machine learning models"
+Python Developer,Innovate Systems,"Python, SQL, Flask, Django, REST API, Git","Develop backend applications using Python"
+NLP Engineer,AI Innovations,"Python, NLP, NLTK, Transformers, LangChain, Deep Learning","Develop natural language processing applications"
+Generative AI Developer,Future AI,"Python, LangChain, RAG, LLM, Vector Database, Prompt Engineering","Develop LLM powered applications"
+Data Scientist,DataWorks,"Python, Statistics, Machine Learning, Pandas, NumPy, SQL","Build predictive models and perform statistical analysis"
